@@ -12,7 +12,7 @@ cp -r ./mini-mvc/etc/boilerplate/src/__core $CURRENT_DIR/src
 rm -r $CURRENT_DIR/scripts
 cp -r ./mini-mvc/etc/boilerplate/scripts $CURRENT_DIR/scripts
 
-for file in requirements.core.txt .env.example Dockerfile container.sh
+for file in requirements.core.txt .env.example Dockerfile container.sh container.dev.sh
 do
   cp ./mini-mvc/etc/boilerplate/$file $CURRENT_DIR/$file
 done
